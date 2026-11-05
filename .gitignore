@@ -1,1 +1,23 @@
+# Rust build output
 /target
+
+# Web build output (trunk uses /dist, wasm-pack uses /pkg)
+/dist
+/pkg
+
+# Local AI assistant notes
+CLAUDE.md
+.claude/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
